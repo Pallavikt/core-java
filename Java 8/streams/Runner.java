@@ -1,4 +1,4 @@
-package com.xworkz.collectionframework.sorting;
+package com.xworkz.collectionframework.list.product.streams;
 
 import com.xworkz.collectionframework.sorting.comparator.*;
 

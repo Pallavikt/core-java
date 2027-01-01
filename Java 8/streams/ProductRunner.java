@@ -1,4 +1,4 @@
-package com.xworkz.collectionframework.list.product;
+package com.xworkz.collectionframework.list.product.streams;
 
 import java.util.*;
 import java.util.function.Function;
