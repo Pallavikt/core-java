@@ -15,6 +15,8 @@ public class EmployeeDto {
     private String lastName;
     private Gender gender;
     private int age;
+    private String dept;
+    private String city;
     private double salary;
     private int joiningYear;
 }
